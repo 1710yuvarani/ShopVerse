@@ -1,0 +1,241 @@
+.shop-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    background-color: var(--primary);
+    padding: 15px 25px;
+    color: var(--white);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.shop-navbar .navbar-brand {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+    font-style: italic;
+
+}
+
+.shop-navbar .navbar-brand:hover {
+    color: var(--white);
+}
+
+.navbar-brand span {
+    color: var(--secondary);
+}
+
+.searchbar {
+    width: 45%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+.searchbar input {
+    color: gray;
+    padding: 12px 0;
+    border: none;
+    width: 100%;
+    box-shadow: none;
+}
+
+.searchbar:focus-within {
+    outline: 2px solid var(--secondary);
+}
+
+.searchbar input:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
+
+.searchbar:hover {
+    cursor: text;
+    box-shadow: none;
+    border: none;
+}
+
+.search-icon {
+    color: var(--primary);
+    font-size: 20px;
+    margin: 0 10px;
+    flex-shrink: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links .login {
+    position: relative;
+}
+
+.nav-links .wishlist-count {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    background: #FFE500;
+    color: #212121;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.wishlist-count:empty {
+    visibility: hidden;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.login:hover {
+    color: var(--secondary);
+}
+
+.login svg {
+    color: white;
+}
+
+
+
+
+
+.account-button {
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+}
+
+.account-button:hover,
+.account-button.show {
+    color: var(--secondary);
+    cursor: pointer;
+}
+
+.shop-navbar .account-menu {
+    background: #f8faff;
+    min-width: 190px;
+    padding: 8px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    top: calc(100% + 12px);
+    position: absolute;
+    z-index: 1050;
+    margin: 0;
+}
+
+.account-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    color: #212121;
+    font-size: 15px;
+    border-radius: 6px;
+}
+
+.account-menu .dropdown-icon {
+    color: var(--primary);
+    font-size: 16px;
+}
+
+.account-menu .dropdown-item:hover {
+    background: #e5efff;
+    color: var(--primary);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* mobile screen media query */
+
+@media (max-width: 767px) {
+
+    .login span {
+        display: none;
+    }
+    .account-button .nav-label {
+        display: none;
+    }
+
+    .account-button {
+        padding: 5px;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+
+    /* Existing responsive CSS */
+    .searchbar {
+        width: 100%;
+        order: 3;
+        margin-top: 12px;
+    }
+
+    .searchbar input {
+        font-size: 14px;
+        padding: 10px;
+
+    }
+
+    .search-icon {
+        font-size: 16px;
+    }
+
+    .shop-navbar .navbar-brand {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .icon {
+        font-size: 18px;
+    }
+
+    .shop-navbar .container-fluid {
+        position: relative;
+    }
+
+    .account-dropdown {
+        position: static;
+    }
+
+    .shop-navbar .account-menu {
+        top: calc(100% + 10px);
+        right: 0;
+        left: auto;
+    }
+}
+
+

@@ -1,0 +1,41 @@
+.empty-state{
+    width: 100%;
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+.empty-state img{
+    width: 220px;
+    max-width: 100%;
+    margin-bottom: 10px;
+    height: auto;
+}
+
+.empty-state h4{
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.empty-state p{
+    color: #777;
+    font-size: 14px;
+    margin: 12px 0 20px; 
+}
+
+.empty-state .btn{
+    padding: 10px 40px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 767px){
+    .empty-state img{
+        width: 160px;
+    }
+
+    .empty-state h4{
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,65 @@
+.checkout-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.checkout-page label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+.checkout-page .form-control {
+    padding: 11px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.payment-option {
+    border: 1px solid #2874f0;
+    background: #f5f9ff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.payment-option input {
+    margin-right: 10px;
+    accent-color: #2874f0;
+}
+
+.payment-option p {
+    margin: 0 0 0 24px;
+    font-size: 13px;
+    color: #777;
+}
+
+.checkout-product {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.checkout-product img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.checkout-product small {
+    color: #777;
+}
+
+@media (max-width: 767px) {
+    .checkout-card {
+        padding: 15px;
+    }
+
+    .checkout-product img {
+        width: 65px;
+        height: 65px;
+    }
+}

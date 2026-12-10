@@ -1,0 +1,254 @@
+.my-orders-page {
+    max-width: 1100px;
+}
+
+/* Order Card */
+
+.order-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* Order Header */
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background: #f5f8ff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.order-header small {
+    color: #777;
+    font-size: 12px;
+}
+
+.order-header h6 {
+    font-size: 14px;
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.order-status {
+    background: #e6f5eb;
+    color: #198754;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Order Body */
+
+.order-body {
+    padding: 25px;
+}
+
+.ordered-product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ordered-product img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.ordered-product h6 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.ordered-product p {
+    font-size: 14px;
+}
+
+/* Delivery Tracking */
+
+.tracking-container {
+    display: flex;
+    margin: 25px 0;
+}
+
+.tracking-step {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    text-align: center;
+    color: #999;
+}
+
+.tracking-circle {
+    width: 34px;
+    height: 34px;
+    background: #e9ecef;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px;
+    position: relative;
+    z-index: 2;
+    font-size: 13px;
+}
+
+.tracking-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    width: 100%;
+    height: 3px;
+    background: #e9ecef;
+}
+
+.tracking-step.completed + .tracking-step.completed::before {
+    content: "";
+    position: absolute;
+    top: 16px;
+    right: 50%;
+    width: 100%;
+    height: 3px;
+    background: #198754;
+    z-index: 1;
+}
+
+.tracking-step.completed .tracking-circle {
+    background: #198754;
+    color: #ffffff;
+}
+
+.tracking-step.completed {
+    color: #198754;
+    font-weight: 600;
+}
+
+.tracking-step span {
+    display: block;
+    font-size: 12px;
+    padding: 0 3px;
+}
+
+/* Cancelled Order */
+
+.order-status.cancelled-status {
+    background: #fde8e8;
+    color: #dc3545;
+}
+
+.cancelled-message {
+    background: #fff5f5;
+    color: #dc3545;
+    border: 1px solid #f5c2c7;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Cancel Button */
+
+.order-body .btn-outline-danger {
+    border-radius: 7px;
+    padding: 8px 20px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.order-body .btn-outline-danger:hover {
+    background: #dc3545;
+    color: #ffffff;
+}
+
+/* Empty Orders */
+
+.empty-orders {
+    background: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 12px;
+    color: #777;
+}
+
+.empty-orders h5 {
+    color: #212121;
+    margin-bottom: 10px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+
+    .order-header {
+        gap: 20px;
+    }
+
+    .order-body {
+        padding: 20px;
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .order-header {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .order-header h6 {
+        font-size: 12px;
+    }
+
+    .order-body {
+        padding: 15px;
+    }
+
+    .ordered-product {
+        gap: 12px;
+    }
+
+    .ordered-product img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .ordered-product h6 {
+        font-size: 14px;
+    }
+
+    .tracking-step span {
+        font-size: 10px;
+    }
+
+    .tracking-circle {
+        width: 26px;
+        height: 26px;
+        font-size: 11px;
+    }
+
+    .tracking-step:not(:last-child)::after,
+    .tracking-step.completed + .tracking-step.completed::before {
+        top: 12px;
+    }
+
+    .order-body .btn-outline-danger {
+        width: 100%;
+    }
+
+    .empty-orders {
+        padding: 40px 15px;
+    }
+}
