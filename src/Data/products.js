@@ -13,7 +13,7 @@ import lipstick from "../assets/products/lipstick.png";
 import babyDress from "../assets/products/babyDress.png";
 import faceSerum from "../assets/products/faceSerum.png";
 import BlueRedmi from "../assets/products/BlueRedmi.png";
-import BluetoothSpeaker from "../assets/products/Bluetooth-speaker.webp";
+import BluetoothSpeaker from "../assets/products/bluetooth-speaker.webp";
 import WashingMachine from "../assets/products/washing-machine.webp";
 import chair from "../assets/products/chair.png";
 import Anarkali from "../assets/products/Anarkali.png";
