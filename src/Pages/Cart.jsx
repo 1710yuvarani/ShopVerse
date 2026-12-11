@@ -5,7 +5,7 @@ import { FaShoppingCart } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import EmptyState from "../Components/EmptyState";
 import EmptyCart from "../assets/EmptyDisplay/EmptyCart.png";
-
+import { formatPrice } from "../Utils/formatPrice";
 
 function Cart() {
 
@@ -57,12 +57,12 @@ function Cart() {
 
               <div className="details-item d-flex justify-content-between pb-1">
                 <span>Price ({totalItems} items)</span>
-                <strong>₹{originalprice}</strong>
+                <strong>₹{formatPrice(originalprice)}</strong>
 
               </div>
               <div className="details-item d-flex justify-content-between pb-1">
                 <span>Discount</span>
-                <strong className="text-success"> - ₹{discount}</strong>
+                <strong className="text-success"> - ₹{formatPrice(discount)}</strong>
               </div>
               <div className="details-item d-flex justify-content-between pb-1">
                 <span>Delivery</span>
@@ -74,7 +74,7 @@ function Cart() {
               <div className="d-flex justify-content-between" >
                 <span> Total Price </span>
                 {cart.length > 0 && (
-                  <strong >₹{totalPrice}</strong>
+                  <strong >₹{formatPrice(totalPrice)}</strong>
                 )}
               </div>
               <hr />

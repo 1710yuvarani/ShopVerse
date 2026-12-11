@@ -3,7 +3,8 @@ import { FaRegHeart, FaShoppingCart, FaHeart } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { WishlistContext } from "../Context/WishlistContext";
-import { CartContext } from "../Context/CartContext"
+import { CartContext } from "../Context/CartContext";
+import { formatPrice } from "../Utils/formatPrice";
 
 function ProductCard(props) {
 
@@ -51,8 +52,8 @@ function ProductCard(props) {
         <p className=" product-rating ">★ {props.product.rating}</p>
 
         <div className=" d-flex align-items-center gap-2 flex-wrap ">
-          <p className="fw-bold mb-2"> ₹{props.product.price} </p>
-          <p className="text-decoration-line-through text-muted small mb-2"> ₹{props.product.originalprice} </p>
+          <p className="fw-bold mb-2"> ₹{formatPrice(props.product.price)} </p>
+          <p className="text-decoration-line-through text-muted small mb-2"> ₹{formatPrice(props.product.originalprice)} </p>
         </div>
 
         <button className="btn btn-primary w-100 mt-auto" onClick={() => handleCart(props.product)} > <FaShoppingCart /> Add to Cart</button>

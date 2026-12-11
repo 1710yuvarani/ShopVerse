@@ -2,7 +2,7 @@ import { useContext } from "react";
 import { CartContext } from "../Context/CartContext";
 import "../Styles/CartItem.css";
 import {FaTrash} from "react-icons/fa";
-
+import { formatPrice } from "../Utils/formatPrice";
 
 
 function CartItem(props) {
@@ -24,7 +24,7 @@ function CartItem(props) {
             <div className="cart-info">
 
                 <h5>{props.product.name}</h5>
-                <p className="fw-bold">₹{props.product.price}</p>
+                <p className="fw-bold">₹{formatPrice(props.product.price)}</p>
 
                 <div className="quantity-controls">
 
@@ -42,7 +42,7 @@ function CartItem(props) {
             <div className="cart-subtotal">
                 <small>Subtotal</small>
                 <h5>₹{subTotal}</h5>
-                <h6 className="text-success text-decoration-line-through fs-6">₹{originalprice}</h6>
+                <h6 className="text-success text-decoration-line-through fs-6">₹{formatPrice(originalprice)}</h6>
                 <h6 className="text-success fs-6 ">- ₹{discount} OFF</h6>
             </div>
 

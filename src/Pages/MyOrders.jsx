@@ -4,7 +4,7 @@ import { Navigate } from "react-router-dom";
 import "../Styles/MyOrders.css";
 import EmptyState from "../Components/EmptyState";
 import EmptyOrders from "../assets/EmptyDisplay/EmptyOrders.png";
-
+import { formatPrice } from "../Utils/formatPrice";
 
 function MyOrders() {
 
@@ -112,7 +112,7 @@ function MyOrders() {
                                         <div className="flex-grow-1">
                                             <h6>{product.name}</h6>
                                             <p className="text-muted mb-1">Quantity: {product.quantity}</p>
-                                            <p className="fw-bold mb-0">₹{product.price * product.quantity}</p>
+                                            <p className="fw-bold mb-0">₹{formatPrice(product.price * product.quantity)}</p>
                                         </div>
                                     </div>
                                 ))}
@@ -144,7 +144,7 @@ function MyOrders() {
 
                                 <div className="d-flex justify-content-between align-items-center">
                                     <h6>Total Amount</h6>
-                                    <h5 className="text-primary fw-bold">₹{item.totalPrice}</h5>
+                                    <h5 className="text-primary fw-bold">₹{formatPrice(item.totalPrice)}</h5>
                                 </div>
 
                                 {item.status === "Order Placed" && (

@@ -3,7 +3,7 @@ import { CartContext } from "../Context/CartContext";
 import { useNavigate, useLocation, Navigate } from "react-router-dom";
 import "../Styles/Checkout.css";
 import { AuthContext } from "../Context/AuthContext";
-
+import { formatPrice } from "../Utils/formatPrice";
 
 
 function CheckOut() {
@@ -146,9 +146,9 @@ function CheckOut() {
                                     <div className="flex-grow-1">
                                         <h6>{item.name}</h6>
                                         <small>Quantity: {item.quantity}</small>
-                                        <p className="fw-bold mb-0">₹{item.price * item.quantity}</p>
-                                        <span className="text-muted text-decoration-line-through me-2 fs-6">₹{item.originalprice * item.quantity}</span>
-                                        <span className="text-success fs-6">₹{(item.originalprice - item.price) * item.quantity} OFF</span>
+                                        <p className="fw-bold mb-0">₹{formatPrice(item.price * item.quantity)}</p>
+                                        <span className="text-muted text-decoration-line-through me-2 fs-6">₹{formatPrice(item.originalprice * item.quantity)}</span>
+                                        <span className="text-success fs-6">₹{formatPrice(item.originalprice - item.price) * item.quantity} OFF</span>
                                     </div>
                                 </div>
                             ))}
@@ -159,12 +159,12 @@ function CheckOut() {
 
                             <div className="details-item d-flex justify-content-between pb-1">
                                 <span>Price ({totalItems} items)</span>
-                                <strong>₹{originalprice}</strong>
+                                <strong>₹{formatPrice(originalprice)}</strong>
 
                             </div>
                             <div className="details-item d-flex justify-content-between pb-1">
                                 <span>Discount</span>
-                                <strong className="text-success"> - ₹{discount}</strong>
+                                <strong className="text-success"> - ₹{formatPrice(discount)}</strong>
                             </div>
                             <div className="details-item d-flex justify-content-between pb-1">
                                 <span>Delivery</span>
@@ -174,7 +174,7 @@ function CheckOut() {
                             <hr />
                             <div className="d-flex justify-content-between">
                                 <h5>Total Amount:</h5>
-                                <h5 className="text-primary fw-bold"> ₹{totalPrice}</h5>
+                                <h5 className="text-primary fw-bold"> ₹{formatPrice(totalPrice)}</h5>
                             </div>
                             <hr />
 

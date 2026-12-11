@@ -5,7 +5,7 @@ import ProductCard from "../Components/ProductCard";
 import { useContext } from "react";
 import { CartContext } from "../Context/CartContext";
 import { useNavigate } from "react-router-dom";
-
+import { formatPrice } from "../Utils/formatPrice";
 
 
 
@@ -49,8 +49,8 @@ function ProductDetails() {
         <h2 > {findProducts.name}</h2>
         <span className="product-rating ">★ {findProducts.rating}</span>
         <div className="d-flex align-items-center gap-2 flex-wrap ">
-          <p className=" fw-bold mb-2"> ₹{findProducts.price}</p>
-          <p className="text-decoration-line-through text-muted small mb-2 "> ₹{findProducts.originalprice}</p>
+          <p className=" fw-bold mb-2"> ₹{formatPrice(findProducts.price)}</p>
+          <p className="text-decoration-line-through text-muted small mb-2 "> ₹{formatPrice(findProducts.originalprice)}</p>
         </div>
         <span className="text-success discount">{findProducts.discount}% OFF</span>
 
